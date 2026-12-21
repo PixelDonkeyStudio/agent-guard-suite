@@ -5,6 +5,8 @@ English | [简体中文](README.zh-CN.md)
 **What did you actually install? One command inventories your skills, MCP
 servers, GGUF models, and local AI services — and scans the lot.**
 
+![agent-guard-suite — terminal](assets/demo.svg)
+
 ```bash
 PYTHONPATH=src python -m agent_guard            # known locations on this machine
 PYTHONPATH=src python -m agent_guard ~/some-folder --lang zh

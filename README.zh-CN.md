@@ -5,6 +5,8 @@
 **你到底装了啥？一条命令清点 skill、MCP 服务器、GGUF 模型、本地 AI
 服务——顺手全扫一遍。**
 
+![agent-guard-suite — terminal](assets/demo.svg)
+
 ```bash
 PYTHONPATH=src python -m agent_guard            # 扫本机已知位置
 PYTHONPATH=src python -m agent_guard ~/some-folder --lang zh
