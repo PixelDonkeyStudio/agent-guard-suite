@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-guard-suite"
+version = "0.1.0"
+description = "Inventory and scan your agent assets: skills, MCP servers, GGUF models, local AI services / Agent 资产清单与安全扫描"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["ai-security", "agent-skills", "mcp", "gguf", "inventory"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+]
+
+[project.scripts]
+agent-guard = "agent_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
